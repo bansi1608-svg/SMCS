@@ -1,0 +1,3 @@
+manager,1234,manager
+customer,abcd,customer
+admin,admin123,admin

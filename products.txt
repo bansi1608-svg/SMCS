@@ -1,0 +1,20 @@
+Apples (1 kg),1200.50,271,Fresh juicy apples
+Bananas (1 kg),100.00,92,Ripe Bananas
+Instant noodles (Pack),25.50,191,Ready-to-cook noodles with tasty masala flavor
+Bread (500 g),45.50,90,Soft and fresh white bread loaf for sandwiches and toast
+Wheat flour(1 kg),55.75,97,Pure whole wheat flour for making chapatis and parathas
+Sugar (1 kg),50.00,297,Refined white sugar ideal for beverages and deserts
+Sunflower Oil (1 L),140.00,91,Refined sunflower oil for frying and daily cooking
+Salt (1 kg),25.50,84,Iodized salt for everyday use
+Tea (250 g),150.00,95,Premium blend black tea leaves with strong aroma
+Coffee (200 g),225.80,38,Instant coffee powder with rich flavor and aroma
+Butter (500 g),280.00,177,Cream and smooth dairy butter for spreading or baking
+Cheese (200 g),150.50,91,Processed cheese slices perfect for sandwiches and pizzas
+Toothpaste (150 g),100.00,195,Flouride toothpaste for clean teeth and fresh breath
+Soap (125 g),40.00,109,Gentle bathing soap with natural fragrance
+Shampoo (200 ml),120.50,92,Nourishing shampoo for soft and shiny hair
+Biscuits (200 g),30.00,93,Crunchy sweet biscuits- ideal for tea-time
+Chocolates (100 g),85.00,294,Rich milk chocolate bar with creamy texture
+Detergent (1 kg),110.00,46,Effective washing powder for bright and clean clothes
+Toilet Paper (Roll),35.00,55,Soft and strong 2-ply toilet tissue
+Instant noodles (Pack),25.50,199,Ready-to-cook noodles with tasty masala flavor
